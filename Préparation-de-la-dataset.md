@@ -33,7 +33,5 @@ ce fichier, va contenir les informations suivantes:
 * region_attributes: description de la region
 
 Exemple:
-''' json
-kfnlfnl
-'''
+
 [https://github.com/skokaina/ImageCode/blob/develop/Assets/via_region_test.json](https://github.com/skokaina/ImageCode/blob/develop/Assets/via_region_test.json)
