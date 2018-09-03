@@ -5,7 +5,7 @@
 
 Le dataset comporte des interfaces utilisateurs mobile(iphoneX) crée a l'aide de Balsamiq en format png.
 
-* Balsamiq: outil permettant de créer des Mockups.
+* [Balsamiq](https://balsamiq.com/): outil permettant de créer des Mockups.
 
 Exemple: 
 
@@ -16,7 +16,7 @@ Exemple:
 * les régions: les widgets
 * les description textuelle de ces widgets 
 
-* VGG Image Annotation: outil utilisé pour définir les régions dans une image et créer des description textuelle de ces régions.
+* [VGG Image Annotation](http://www.robots.ox.ac.uk/~vgg/software/via/): outil utilisé pour définir les régions dans une image et créer des description textuelle de ces régions.
 
 Exemple:
 ![](https://github.com/skokaina/ImageCode/blob/develop/Assets/example_via_widget.png)
@@ -33,5 +33,7 @@ ce fichier, va contenir les informations suivantes:
 * region_attributes: description de la region
 
 Exemple:
-
+''' json
+kfnlfnl
+'''
 [https://github.com/skokaina/ImageCode/blob/develop/Assets/via_region_test.json](https://github.com/skokaina/ImageCode/blob/develop/Assets/via_region_test.json)
