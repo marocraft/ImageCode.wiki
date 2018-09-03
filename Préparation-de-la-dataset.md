@@ -3,8 +3,7 @@
 * Test: dossier comportant 20 % du dataset.
 * Train: dossier comportant 80 % du dataset. 
 
-Le dataset comporte des interfaces utilisateurs mobile(iphoneX) crée a l'aide de 
-[Balsamiq]([Balsamiq](https://balsamiq.com/)) en format png.
+Le dataset comporte des interfaces utilisateurs mobile(iphoneX) crée a l'aide de [Balsamiq](https://balsamiq.com/) en format png.
 
 * Balsamiq: outil permettant de créer des Mockups.
 
