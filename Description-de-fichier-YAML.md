@@ -24,5 +24,24 @@ c'est-à-dire un objet window peut contenir dans un premier temps deux élément
 
 
 ![](https://github.com/skokaina/ImageCode/blob/develop/Assets/Window.png)
+* Window : c'est un composant graphique qui contient l'ensemble des autres composants à l'intérieur, il peut occuper une partie de l'écran comme il peut occuper la totalité.
+* Button : est élément graphique qui peut être trouver sur un écran pour lancer une action.
+* Input  : est un élément graphique qui nous  permet de saisir un champ texte simple. 
 ## Format de fichier:
+ Le fichier YAML de l'image précedente peut être présenté comme suit: 
+
+```
+---
+name: Window
+width: 600px
+height: 1000px
+Button:
+  name: Button
+  width: 300px
+  height: 100px
+Input:
+  name: Button
+  width: 400px
+  height: 110px
+```
 
