@@ -22,5 +22,7 @@ Pour une personne qui à un nom, prénom , email et téléphone, on peut le pré
 le fichier en question représente la forme et les caractéristiques des éléments graphique, ces éléments sont présentées sous forme de  la hérarchie suivante.
 c'est-à-dire un objet window peut contenir dans un premier temps deux élément un objet de type button et un autre de type input.
 
+
+![](https://github.com/skokaina/ImageCode/blob/develop/Assets/Window.png)
 ## Format de fichier:
 
