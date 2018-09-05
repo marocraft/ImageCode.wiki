@@ -1,6 +1,6 @@
 ## Contexte: 
   Dans ce projet pour faire présenter l'ensemble des données en entrée au générateur de code, nous avons choisi un format de fichier YAML.
-YAML est un format de reprsentation des données dans un fichier de l'extension .yml . Un fichier YAML
+YAML est un format de représentation des données dans un fichier de l'extension .yml . Un fichier YAML
  * a une clé qui determine la valeur associé à cette clé (clé --> valeur).
  * commence par "---"
  * une liste de valeur commence par "-"
