@@ -1,5 +1,5 @@
 ## Contexte: 
-  Dans notre projet pour faire présenter l'ensemble des données en entrée au générateur de code, nous avons choisi un format de fichier YAML.
+  Dans ce projet pour faire présenter l'ensemble des données en entrée au générateur de code, nous avons choisi un format de fichier YAML.
 YAML est un format de reprsentation des données dans un fichier de l'extension .yml . Un fichier YAML
  * a une clé qui determine la valeur associé à cette clé (clé --> valeur).
  * commence par "---"
@@ -32,16 +32,17 @@ c'est-à-dire un objet window peut contenir dans un premier temps deux élément
 
 ```
 ---
-name: Window
-width: 600px
-height: 1000px
-Button:
-  name: Button
-  width: 300px
-  height: 100px
-Input:
-  name: Button
-  width: 400px
-  height: 110px
+-Window:
+  name: Window
+  width: 600px
+  height: 1000px
+  Button:
+    name: Button
+    width: 300px
+    height: 100px
+  Input:
+    name: Button
+    width: 400px
+    height: 110px
 ```
 
