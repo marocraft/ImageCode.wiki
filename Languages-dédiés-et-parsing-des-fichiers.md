@@ -7,7 +7,12 @@ il permet de cerner le language d'un domaine, pour mieux le présenter et le man
 -SQL : intéroger une base de données tout en utilisant des requetes structurées.
 -R : est un language dédie au domaine de la statistique et analyse des données.
 #AST( Abstract Syntax Tree) :
- cette notion ilusstre la manière avec la quelle la DSL ou (language)  sera parcouru
+ cette notion ilusstre la manière avec la quelle la DSL ou (language)  sera parcouru.
 #exemple de AST:
-
+while b ≠ 0
+     if a > b
+            a := a − b
+     else
+            b := b − a
+return a
 # outils de parsing
