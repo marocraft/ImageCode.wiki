@@ -15,7 +15,7 @@ ainsi lorsque vous créez une UI, il ne vous restera plus qu'à "remplir les bla
 ### Pour le container ça correspond a une view en react native:
 ```javascript
     <View>
-        <View style={{width: 50, height: 50, backgroundColor: 'blue'}} />
+        <View style={{width: 50, height: 50}} />
     </View>
 ```
 ### Pour le button ça va correspondre à un button en react native:
