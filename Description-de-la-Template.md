@@ -36,7 +36,7 @@ ainsi lorsque vous créez une UI, il ne vous restera plus qu'à "remplir les bla
 ### Pour le radio button, quand a lui il correspond au bout de code suivant:
 ```javascript
         <RadioButton style={{Width: 50, height: 50}}>
-                 <Text>name</Text>
+                 <Text>name du radio button</Text>
         </RadioButton>
 ```
 
